@@ -14,7 +14,7 @@
 ## 👋 About me
 
 - 💼 **Technical Lead at EY GDS**, leading React and Next.js development with Australian stakeholders
-- 🌏 Before EY, two years working remotely for **Seminal**, a Melbourne company, growing from React developer to full-stack
+- 🌏 Before EY, two years working remotely for **Seminal**, a Melbourne company, most recently as a senior full-stack software engineer
 - 🤖 Interested in LLM features and AI workflow automation
 - 📚 Co-author of an [IEEE paper on AI-supported e-learning](https://ieeexplore.ieee.org/document/10417346) (ICAC 2023)
 - 🎓 BSc (Hons) in Information Technology, Software Engineering, SLIIT
@@ -24,14 +24,7 @@
 
 | 🌱 Elzian Agro | ➜ | ⚙️ Matrix Mantra | ➜ | 🌏 Seminal, Melbourne | ➜ | 🚀 **EY GDS** |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| React and Flutter | | Software Engineer | | Frontend to full-stack | | **Technical Lead** |
-
-## 🚀 Featured work
-
-| Project | What it does | Built with |
-|---|---|---|
-| 📚 **[AI-supported e-learning](https://ieeexplore.ieee.org/document/10417346)** | Turns PDF content into structured short notes. My part of a published team research project. | React, FastAPI, T5 Transformer |
-| 🎓 **[Research project management](https://github.com/Nirojan-99/AF-RPMT)** | University team project for students, supervisors, panels and admins | React, Redux Toolkit, Node.js, Express, MongoDB |
+| React and Flutter | | Software Engineer | | Senior Full-Stack Software Engineer | | **Technical Lead** |
 
 ## 🛠️ Languages and tools
 
