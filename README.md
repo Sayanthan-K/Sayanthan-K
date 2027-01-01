@@ -13,7 +13,7 @@
 
 ## 👋 About me
 
-- 💼 **Technical Lead at EY GDS**, leading React and Next.js development with Australian stakeholders
+- 💼 **Technical Lead at EY GDS**
 - 🌏 Before EY, two years working remotely for **Seminal**, a Melbourne company, most recently as a senior full-stack software engineer
 - 🤖 Interested in LLM features and AI workflow automation
 - 📚 Co-author of an [IEEE paper on AI-supported e-learning](https://ieeexplore.ieee.org/document/10417346) (ICAC 2023)
