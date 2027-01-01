@@ -11,10 +11,6 @@
   <a href="https://stackoverflow.com/users/14484119/sayanthan-kathirkamanathan"><img src="https://img.shields.io/badge/Stack_Overflow-BA4A00?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=1F9BB0&center=true&vCenter=true&width=700&lines=I+lead+React+and+Next.js+development+at+EY+GDS;I+build+full-stack+apps+with+.NET+and+Node.js;I+bring+LLM+features+into+real+products;IEEE-published+in+AI-supported+e-learning" alt="I lead React and Next.js development at EY GDS">
-</p>
-
 ## 👋 About me
 
 - 💼 **Technical Lead at EY GDS**, leading React and Next.js development with Australian stakeholders
