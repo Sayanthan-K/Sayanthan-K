@@ -26,12 +26,9 @@
 
 ## 🧭 My journey
 
-```mermaid
-flowchart LR
-    A["🌱 Elzian Agro<br/>React and Flutter"] --> B["⚙️ Matrix Mantra<br/>Software Engineer"]
-    B --> C["🌏 Seminal, Melbourne<br/>Frontend to full-stack"]
-    C --> D["🚀 EY GDS<br/>Technical Lead"]
-```
+| 🌱 Elzian Agro | ➜ | ⚙️ Matrix Mantra | ➜ | 🌏 Seminal, Melbourne | ➜ | 🚀 **EY GDS** |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| React and Flutter | | Software Engineer | | Frontend to full-stack | | **Technical Lead** |
 
 ## 🚀 Featured work
 
